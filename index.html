@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tabby Cat 3D · Claude Opus 5.5</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div class="title">Tabby cat <span>procedural 3D · shell fur · IK walk</span></div>
+  <div class="btns">
+    <button data-mode="walk" class="on">Walk</button>
+    <button data-mode="sit">Sit</button>
+    <button data-mode="treadmill">Walk in place</button>
+    <button data-mode="stand">Stand</button>
+    <button id="spin">Orbit</button>
+  </div>
+</div>
+<div id="badge"></div>
+<div id="loading">building cat…</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

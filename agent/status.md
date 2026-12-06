@@ -29,3 +29,8 @@
    - the ears could be slightly larger and more rounded at the tip.
 4. Walk: the legs look short under the fat body (true to a fat cat, but the stride shows little leg). The paw lift could be higher.
 5. The fur shells are a little uniform at the silhouette. A stray-hair or clump-variation pass would add realism.
+
+## Deploy
+- Live: https://ecooxai.github.io/graywhitecat3d-claude-opus-5.5/ (gh-pages = dist/)
+- Source: https://github.com/ecooxai/graywhitecat3d-claude-opus-5.5 (main = subtree of graywhitecat-3d/; local branch opus-5.5_claude-code_graywhitecat-3d)
+- Redeploy: copy dist/ to a temp dir, `git init -b gh-pages`, commit, force-push to the repo's gh-pages. Update main with `git subtree split --prefix=graywhitecat-3d -b gwc-split && git push gwc gwc-split:main`.
